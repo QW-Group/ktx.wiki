@@ -1,4 +1,4 @@
-This taken from KTPro documentation, dated 27th February 2002
+This taken from KTPro documentation for version 1.53 [build 38028], dated 27th February 2002
 
 # Reliable Weapons
 
