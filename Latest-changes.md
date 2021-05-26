@@ -1,3 +1,36 @@
+## KTX 1.40-dev changes
+
+### Coach
+https://github.com/deurk/ktx/issues/135
+https://github.com/deurk/ktx/issues/136
+
+### Gameplay - pause
+https://github.com/deurk/ktx/issues/138
+
+### Berzerk is back!
+https://github.com/deurk/ktx/issues/123
+
+### Matchtag
+https://github.com/deurk/ktx/issues/98
+
+### Elected admin tweaks
+https://github.com/deurk/ktx/issues/127
+https://github.com/deurk/ktx/issues/159
+
+### Prewar
+https://github.com/deurk/ktx/issues/122
+https://github.com/deurk/ktx/issues/151
+
+
+### Server side weapon select
+Lots of fixes by meag.
+For this to work you currently need meag's mvdsv binary.
+
+
+
+
+
+
 ## KTX 1.38 changes
 
 ### Race
