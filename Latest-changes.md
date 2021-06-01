@@ -35,9 +35,10 @@ Lots of fixes by meag.
 For this to work you currently need meag's mvdsv binary.
 
 
-### New game modes (2on2on2; 3on3on3; 4on4on4)
-https://github.com/deurk/ktx/pull/166
-For this to work, you need `set k_allowed_free_modes 2047` in your server settings.
+### New game modes (2on2on2; 3on3on3; 4on4on4; XonX)
+https://github.com/deurk/ktx/issues/165
+https://github.com/deurk/ktx/issues/109
+For this to work, you need `set k_allowed_free_modes 4095` in your server settings.
 
 
 
