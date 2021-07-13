@@ -43,6 +43,9 @@ https://github.com/deurk/ktx/issues/109
 For this to work, you need `set k_allowed_free_modes 4095` in your server settings.
 
 
+### New command: slowready
+it is like ready, but don't activate the idlebot
+https://github.com/deurk/ktx/issues/171
 
 ***
 
