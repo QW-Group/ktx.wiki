@@ -48,6 +48,10 @@ it is like _ready_, but don't activate the idlebot
 
 https://github.com/deurk/ktx/issues/171
 
+
+### LG stats in endgame report
+https://github.com/deurk/ktx/issues/170
+
 ***
 
 ## KTX 1.38 changes
