@@ -29,9 +29,10 @@
 
 
 ### New game modes
-- Added: 2on2on2; 3on3on3 and 4on4on4 game modes ([Issue #165](https://github.com/deurk/ktx/issues/165)
+- Added: 2on2on2; 3on3on3 and 4on4on4 game modes ([Issue #165](https://github.com/deurk/ktx/issues/165))
 - Added: XonX game mode (type _/XonX_ in the console). This will allow up to 32 players to form 2 teams ([Issue #109](https://github.com/deurk/ktx/issues/109))
-**Note:** TO allow these new modes you need the _set k_allowed_free_modes 4095_ entry in your server config.
+
+**Note:** To allow these new modes you need the _set k_allowed_free_modes 4095_ entry in your server config.
 
 
 ### Slowready
