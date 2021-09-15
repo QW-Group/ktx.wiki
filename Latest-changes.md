@@ -1,9 +1,9 @@
-## KTX 1.40-dev changes
+## KTX 1.40 Release Notes
 
 ### Coach
-https://github.com/deurk/ktx/issues/135
+- Fixed: Coach cannot rejoin when _nospecs_ is on ([Issue #135](https://github.com/deurk/ktx/issues/135))
+- Fixed: When a coach disconnect, a new player cannot be elected as coach ([Issue #136](https://github.com/deurk/ktx/issues/136))
 
-https://github.com/deurk/ktx/issues/136
 
 
 ### Gameplay - pause
