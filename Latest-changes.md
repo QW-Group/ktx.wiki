@@ -35,7 +35,7 @@
 
 
 ### Slowready
-- Added: A new command is available: _/slowready_. It works like _ready_, but don't activate the idlebot ([Issue #171](https://github.com/deurk/ktx/issues/171)
+- Added: A new command is available: _/slowready_. It works like _ready_, but don't activate the idlebot ([Issue #171](https://github.com/deurk/ktx/issues/171))
 
 
 ### LG stats in endgame report
