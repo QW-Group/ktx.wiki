@@ -20,17 +20,17 @@
 ### Elected admin
 - Changed: When a player become an elected admin, his previous vote for a map is cleared ([Issue #127](https://github.com/deurk/ktx/issues/127))
 - Changed: An elected admin's vote for a map counts as normal vote. Not forcing an immediate map change ([Issue #127](https://github.com/deurk/ktx/issues/127))
-- Added: An elected admin has a new command to force an immediate map change: _/forcemap <mapname>_ ([Issue #159](https://github.com/deurk/ktx/issues/159)
+- Added: An elected admin has a new command to force an immediate map change: _/forcemap <mapname>_ ([Issue #159](https://github.com/deurk/ktx/issues/159))
 
 
 ### Prewar
-- Changed: Map change does not unready players ([Issue #122](https://github.com/deurk/ktx/issues/122)
-- Added: Spawn locations can be toggled during prewar with the _/spawn_show_ command ([Issue #151](https://github.com/deurk/ktx/issues/151)
+- Changed: Map change does not unready players ([Issue #122](https://github.com/deurk/ktx/issues/122))
+- Added: Spawn locations can be toggled during prewar with the _/spawn_show_ command ([Issue #151](https://github.com/deurk/ktx/issues/151))
 
 
 ### New game modes
 - Added: 2on2on2; 3on3on3 and 4on4on4 game modes ([Issue #165](https://github.com/deurk/ktx/issues/165)
-- Added: XonX game mode (type _/XonX_ in the console). This will allow up to 32 players to form 2 teams ([Issue #109](https://github.com/deurk/ktx/issues/109)
+- Added: XonX game mode (type _/XonX_ in the console). This will allow up to 32 players to form 2 teams ([Issue #109](https://github.com/deurk/ktx/issues/109))
 **Note:** TO allow these new modes you need the _set k_allowed_free_modes 4095_ entry in your server config.
 
 
@@ -39,7 +39,7 @@
 
 
 ### LG stats in endgame report
-- Added: Endgame report contains statistics of LG ([Issue #170](https://github.com/deurk/ktx/issues/170)
+- Added: Endgame report contains statistics of LG ([Issue #170](https://github.com/deurk/ktx/issues/170))
 
 
 ### Server side weapon select
