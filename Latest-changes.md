@@ -43,7 +43,7 @@
 
 
 ### Server side weapon select
-- Lots of fixes by meag. For this to work you currently need meag's mvdsv binary.
+- Lots of fixes by meag. For this to work you need the v0.34 (or newer) mvdsv binary.
 
 
 
