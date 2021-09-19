@@ -6,7 +6,7 @@
 
 
 ### Pause
-- Added: Every player has 3 possibility to pause a game. Previously it was only possible for (elected) admins. ([Issue #138](https://github.com/deurk/ktx/issues/138))
+- Added: Every player has 3 possibility to pause a game with matchtag set. Previously it was only possible for (elected) admins. ([Issue #138](https://github.com/deurk/ktx/issues/138))
 
 
 ### Berzerk
