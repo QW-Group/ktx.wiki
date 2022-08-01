@@ -29,6 +29,8 @@ Ring: Total amount of Ring of Shadow Power taken
 LG%: Lightning Gun efficiency percentage  
 RL%: Rocket Launcher efficiency percentage  
 GL%: Grenade Launcher efficiency percentage  
+SNG%: Super NailGun efficiency percentage  
+NG%: NailGun efficiency percentage  
 SSG%: Super ShotGun efficiency percentage  
 SG%: ShotGun efficiency percentage  
 
