@@ -3,7 +3,6 @@ During the Summer of 2022 the endgame statistics got an overhaul. This is an ove
 # Player statistics:
 
 ## Kill Statistics:
-
 Frag: Total amount of frags  
 Kill: Total amount of kills  
 Death: Total amount of deaths  
@@ -17,7 +16,7 @@ CTF: (frags - ctf_points) / (frags - ctf_points + deaths) * 100
 RA: (wins * 100) / (loses + wins)  
 other: frags / (frags + deaths) * 100  
 
-## Armor+Powerup taken:
+## Armor+Powerup Taken:
 GA: Total amount of Green Armor taken  
 YA: Total amount of Yellow Armor taken  
 RA: Total amount of Red Armor taken  
@@ -26,28 +25,70 @@ Quad: Total amount of Quad Damage taken
 Pent: Total amount of Pentagram taken  
 Ring: Total amount of Ring of Shadow Power taken  
 
-## Weapon efficiency:
+## Weapon Efficiency:
 LG%: Lightning Gun efficiency percentage  
 RL%: Rocket Launcher efficiency percentage  
 GL%: Grenade Launcher efficiency percentage  
-SSG%: Super ShutGun efficiency percentage  
-SG%: ShutGun efficiency percentage  
+SSG%: Super ShotGun efficiency percentage  
+SG%: ShotGun efficiency percentage  
 
 Efficiency calculation:  
 100.0 * weapon_hit / weapon_attack
 
-## Weapon taken:
+## Weapon Taken:
 LG: Total amount of Lightning Gun taken  
 RL: Total amount of Rocket Launcher taken  
 GL: Total amount of Grenade Launcher taken  
 SNG: Total amount of Super NailGun taken  
 NG: Total amount of NailGun taken  
-SSG: Total amount of Super ShutGun taken  
+SSG: Total amount of Super ShotGun taken  
 
-## Weapon dropped:
+## Weapon Dropped:
 LG: Total amount of Lightning Gun dropped  
 RL: Total amount of Rocket Launcher dropped  
 GL: Total amount of Grenade Launcher dropped  
 SNG: Total amount of Super NailGun dropped  
 NG: Total amount of NailGun dropped  
-SSG: Total amount of Super ShutGun dropped  
+SSG: Total amount of Super ShotGun dropped  
+
+## Weapon Kills:
+LG: Total amount of kills with Lightning Gun  
+RL: Total amount of kills with Rocket Launcher  
+GL: Total amount of kills with Grenade Launcher  
+SNG: Total amount of kills with Super NailGun  
+NG: Total amount of kills with NailGun  
+SSG: Total amount of kills with Super ShotGun  
+SG: Total amount of kills with ShotGun  
+
+## Enemy Weapon Killed:
+LG: Total amount of enemy with Lightning Gun killed  
+RL: Total amount of enemy with Rocket Launcher killed  
+GL: Total amount of enemy with Grenade Launcher killed  
+SNG: Total amount of enemy with Super NailGun killed  
+NG: Total amount of enemy with NailGun killed  
+SSG: Total amount of enemy with Super ShotGun killed  
+
+## Damage Statistics:
+Taken: Total amount of damage taken  
+Given: Total amount of damage given  
+EWeap: Total amount of damage given to enemy weapon carriers  
+Team: Total amount of damage given to teammates  
+Self: Total amount of damage given to self
+ToDie: Calculated as: damage taken / deaths
+
+## Item Times (format: mm:ss):
+RA: Total amount of time player had Red Armor  
+YA: Total amount of time player had Yellow Armor  
+GA: Total amount of time player had Green Armor  
+Mega: Total amount of time player had Megahealth  
+Quad: Total amount of time player had Quad Damage  
+Pent: Total amount of time player had Pentagram  
+Ring Total amount of time player had Ring of Shadow Power  
+
+## Weapon Times (format: mm:ss):
+LG: Total amount of time player had Lightning Gun  
+RL: Total amount of time player had Rocket Launcher  
+GL: Total amount of time player had Grenade Launcher  
+SNG: Total amount of time player had Super NailGun  
+NG: Total amount of time player had NailGun  
+SSG: Total amount of time player had Super ShotGun
