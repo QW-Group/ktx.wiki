@@ -1,7 +1,6 @@
 During the Summer of 2022 we did the endgame statistics overhaul. This is an overview about the new layout.
 
 # Player statistics:
-
 ## Kill Statistics:
 Frag: Total amount of frags  
 Kill: Total amount of kills  
