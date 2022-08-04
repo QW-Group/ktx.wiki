@@ -1,5 +1,56 @@
 During the Summer of 2022 we did the endgame statistics overhaul. This is an overview about the new layout.
 
+# Midair mode
+## Midair statistics:
+Tot: Total amount of midairs  
+Bro: Total amount of Bronze midairs  
+Sil: Total amount of Silver midairs  
+Gol: Total amount of Gold midairs  
+Pla: Total amount of Platinum midairs  
+Sto: Total amount of stomps  
+Bon: Total amount of bonuses (10 packs gives you haste)  
+Max: Maximum height of midairs  
+Avg: Average height of midairs
+
+## Kill Statistics:
+Frag: Total amount of frags  
+SpwnF: Total amount of spawn frags  
+Strk: Longest Kill streak  
+RL %: Rocket Launcher Efficiency percentage  
+
+----------------------------------------------------------
+
+# Instagib mode
+## Instagib statistics:
+Coil: Total amount of kills with CoilGun  
+Axe: Total amount of kills with Axe  
+Stmp: Total amount of stomps  
+Mult: Total amount of multigibs  
+MMax: Maximum amount of kills during multigibs  
+Air: Total amount of air kills  
+TotH: Total amount of height of airgibs  
+MaxH: Maximum height of airgibs  
+Ring: Total amount of Ring of The Shadow Magic powerups  
+
+## Kill Statistics:
+Point: Total amount of frags  
+Frag: Total amount of gibs combined (coilgun + axe + stomps)  
+Death: Total amount of deaths  
+SpwnF: Total amount of spawn frags  
+Strk: Longest Kill streak  
+CG %: CoilGun Efficiency percentage  
+
+----------------------------------------------------------
+
+# LGC mode
+## LGC statistics:
+Score: (Total amount of frags) * (Lightning Gun efficiency percentage)  
+Over: Overshaft percentage (calculated: (overshaft-count * 100) / LG-attack)  
+Under: Undershaft percentage (calculated: (undershaft-count * 100) / LG-attack)  
+LG %: Lightning Gun efficiency percentage
+
+----------------------------------------------------------
+
 # Player statistics:
 ## Kill Statistics:
 Frag: Total amount of frags  
