@@ -51,7 +51,7 @@ LG %: Lightning Gun efficiency percentage
 
 ----------------------------------------------------------
 
-# Player statistics:
+# Duel or Team mode:
 ## Kill Statistics:
 Frag: Total amount of frags  
 Kill: Total amount of kills  
@@ -144,3 +144,54 @@ GL: Total amount of time player had Grenade Launcher
 SNG: Total amount of time player had Super NailGun  
 NG: Total amount of time player had NailGun  
 SSG: Total amount of time player had Super ShotGun
+
+## CTF Statistics:
+Fla: Total amount of flag pickups  
+Cap: Total amount of flag captures  
+Ret: Total amount of flag returns  
+Dfl: Total amount of flag defends
+DCa: Total amount of carrier defends  
+Res: Total amount of Resistance Rune time  
+Str: Total amount of Strength Rune time  
+Hst: Total amount of Haste Rune time  
+Rgn: Total amount of Regeneration Rune time  
+
+----------------------------------------------------------
+
+# Teamplay:
+## Team Items Taken:
+RA: Total amount of Red Armor taken  
+YA: Total amount of Yellow Armor taken  
+GA: Total amount of Green Armor taken  
+MH: Total amount of Megahealth taken  
+Q: Total amount of Quad Damage taken  
+P: Total amount of Pentagram taken  
+R: Total amount of Ring of the Shadow Magic taken  
+
+## Team Weapons:
+LGT: Total amount of Lightning Gun taken  
+LGK: Total amount of Lightning Gun killed  
+LGD: Total amount of Lightning Gun dropped  
+LGX: Total amount of Lightning Gun transferred  
+RLT: Total amount of Rocket Launcher taken  
+RLK: Total amount of Rocket Launcher killed  
+RLD: Total amount of Rocket Launcher dropped  
+RLX: Total amount of Rocket Launcher transferred  
+
+## Team Frags+Damage:
+Frags: Total amount of frags  
+Given: Total amount of damage given  
+Taken: Total amount of damage taken  
+EWep: Total amount of damage given to enemy weapons  
+Team: Total amount of damage given to teammates
+
+## Team CTF statistics:
+Fla: Total amount of flag pickups  
+Cap: Total amount of flag captures  
+Ret: Total amount of flag returns  
+Dfl: Total amount of flag defends
+DCa: Total amount of carrier defends  
+Res: Total amount of Resistance Rune time  
+Str: Total amount of Strength Rune time  
+Hst: Total amount of Haste Rune time  
+Rgn: Total amount of Regeneration Rune time  
