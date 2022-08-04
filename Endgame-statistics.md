@@ -1,4 +1,4 @@
-During the Summer of 2022 the endgame statistics got an overhaul. This is an overview about the new layout.
+During the Summer of 2022 we did the endgame statistics overhaul. This is an overview about the new layout.
 
 # Player statistics:
 
