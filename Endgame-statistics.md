@@ -1,4 +1,8 @@
-During the Summer of 2022 we did the endgame statistics overhaul. This is an overview about the new layout.
+Detailed Endgame statistics overview.
+Can be listed with the /laststats command (from KTX v1.42 and higher)
+To automatically trigger this, you need to set the following in your ezquake config:
+alias on_matchend "laststats"
+alias infoset "cmd info ev 8"
 
 # Midair mode
 ## Midair statistics:
