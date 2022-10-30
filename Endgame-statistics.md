@@ -87,6 +87,16 @@ SG%: ShotGun efficiency percentage
 Efficiency calculation:  
 100.0 * weapon_hit / weapon_attack
 
+## Weapon Damage:
+LG: Total amount of given Lightning Gun damage
+RL: Total amount of given Rocket Launcher damage
+GL: Total amount of given Grenade Launcher damage
+SNG: Total amount of given Super NailGun damage
+NG: Total amount of given NailGun damage
+SSG: Total amount of given Super ShotGun damage
+SG: Total amount of given Super ShotGun damage
+
+
 ## Weapon Taken:
 LG: Total amount of Lightning Gun taken  
 RL: Total amount of Rocket Launcher taken  
@@ -132,7 +142,6 @@ ToDie: Calculated as: damage taken / deaths
 RA: Total amount of time player had Red Armor  
 YA: Total amount of time player had Yellow Armor  
 GA: Total amount of time player had Green Armor  
-Mega: Total amount of time player had Megahealth  
 Quad: Total amount of time player had Quad Damage  
 Pent: Total amount of time player had Pentagram  
 Ring Total amount of time player had Ring of Shadow Power  
